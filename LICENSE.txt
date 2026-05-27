@@ -1,0 +1,10 @@
+〜〜〜〜🇯🇵〜〜〜〜
+
+1. 自作発言を禁止します。
+2. AIの学習、およびAIを使用したコード編集を禁止します。
+3. このソースコードを使って作成した場合、必ずREADME、もしくはLICENSEに「AlRee Obfuscatorを参考にしました」と書いてください。
+
+〜〜〜〜🇺🇸＆🇬🇧〜〜〜〜
+1. Self-made statements are prohibited.
+2. AI learning and code editing using AI are prohibited.
+3. If you create using this source code, please be sure to write "I referred to AlRee Obfuscator" in the README or LICENSE.
